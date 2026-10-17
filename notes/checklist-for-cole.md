@@ -26,6 +26,7 @@ Notes: `notes/data-inventory.md`, `notes/app-store-privacy-label.md`.
   - the Texas governing-law clause (unchanged)
   - whether an arbitration / class-action waiver is wanted (not added)
 - [ ] **Remove the DRAFT banners and the `<!-- DRAFT … -->` / `<!-- REVIEW … -->` comments** from `index.html`, `dmca.html` and `tos/index.html` once approved.
+- [ ] **Keep `notes/` off the public site.** GitHub Pages publishes every file in the repo, and `notes/` lists the app's privacy gaps. This branch adds `_config.yml` with `exclude: [notes]` for the Jekyll build. If Pages is set to deploy another way (Actions / `.nojekyll`), move `notes/` out of the repo before merging, or verify `https://ctperry0301.github.io/timeline-privacy/notes/data-inventory` returns 404 after the merge.
 - [ ] **Merge to `main` to publish.** The site may auto-publish from main, so only after the steps above.
 - [ ] **Notify users of the material change** in the app; the policy promises an in-app notice before material changes take effect. Then bump the "Last updated" date to the actual publish date if it's not October 17.
 - [ ] **Update the App Store Connect privacy label** from `notes/app-store-privacy-label.md` (App Store Connect → App → App Privacy). Decide the ⚠️ items: Contacts, Coarse Location, Phone Number, Product Personalization.

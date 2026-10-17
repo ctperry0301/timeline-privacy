@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) build settings.
+# notes/ holds internal working notes (data inventory, App Store label, checklist) and must not be published.
+exclude:
+  - notes
